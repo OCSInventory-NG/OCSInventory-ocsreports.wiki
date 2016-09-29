@@ -4,9 +4,13 @@ When installing a plugin using the plugin engine two installation are done :
 
 To install the ocsserver part a webservice is used to send file and submit them to the server.
 
-Some error can be encountered, here is the web service error code return : 
+If the web service encounter an error on install you will see something like this on the plugin manager menu : 
 
-Err_01 : Residual files found in plugins dir ( by default -> /etc/ocsinventory-server/plugins/" )
+![](http://imgur.com/PI4iBNA)
+
+Here is the web service error code return : 
+
+Err_01 : Residual files found in plugins dir ( by default -> /etc/ocsinventory-server/plugins/PLUGIN_NAME.conf" )
 
 Err_02 : Module transfer between ocsreports and ocsserver failed ( Can be a network related issue )
 
