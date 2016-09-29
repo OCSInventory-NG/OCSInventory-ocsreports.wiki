@@ -6,7 +6,7 @@ To install the ocsserver part a webservice is used to send file and submit them 
 
 If the web service encounter an error on install you will see something like this on the plugin manager menu : 
 
-![Error](http://imgur.com/PI4iBNA)
+[Imgur](http://i.imgur.com/PI4iBNA.png)
 
 Here is the web service error code return : 
 
