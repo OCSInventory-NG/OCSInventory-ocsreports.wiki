@@ -1,4 +1,10 @@
-Here is the web service error code return : 
+When installing a plugin using the plugin engine two installation are done : 
+- Ocsreports install which is the display "side" of the plugin ( Menu / Stats / Tables )
+- Ocsserver install which is the communication side of the plugin ( Contain map.pm of the plugin and plugin configuration )
+
+To install the ocsserver part a webservice is used to send file and submit them to the server.
+
+Some error can be encountered, here is the web service error code return : 
 
 Err_01 : Residual files found in plugins dir ( by default -> /etc/ocsinventory-server/plugins/" )
 
