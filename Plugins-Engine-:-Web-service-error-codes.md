@@ -1,6 +1,6 @@
-When installing a plugin using the plugin engine two installation are done : 
+When installing a plugin using the plugin engine two installations are done : 
 - Ocsreports install which is the display "side" of the plugin ( Menu / Stats / Tables )
-- Ocsserver install which is the communication side of the plugin ( Contain map.pm of the plugin and plugin configuration )
+- Ocsserver install which is the communication side of the plugin ( Contain Map.pm of the plugin and plugin configuration )
 
 To install the ocsserver part a webservice is used to send file and submit them to the server.
 
